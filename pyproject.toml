@@ -1,0 +1,13 @@
+[project]
+name = "backtrader-mcp"
+version = "0.1.0"
+description = "An MCP server that turns Backtrader into an AI-accessible trading sandbox."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "backtrader[plotting]>=1.9.78.123",
+    "ccxt>=4.5.22",
+    "mcp[cli]>=1.22.0",
+    "pandas>=2.3.3",
+    "plotly>=6.5.0",
+]
